@@ -1,0 +1,26 @@
+# SpecimenGuard – Production Dependencies
+# All active phases: 1 through 6
+
+streamlit>=1.32.0
+pandas>=2.1.0
+numpy>=1.26.0
+sqlalchemy>=2.0.0
+passlib[bcrypt]>=1.7.4
+python-dotenv>=1.0.0
+plotly>=5.18.0
+
+# Phase 2 – Labels, QR/Barcode, Camera Simulation, OCR
+qrcode[pil]>=7.4.2
+Pillow>=10.2.0
+reportlab>=4.1.0
+pyzbar>=0.1.9
+
+# Phase 3 – Machine Learning (optional — enable when dataset is available)
+# scikit-learn>=1.4.0
+# xgboost>=2.0.0
+# shap>=0.44.0
+# imbalanced-learn>=0.12.0
+
+# Phase 6 – Background Processing (optional — enable for production deployment)
+# apscheduler>=3.10.0
+# loguru>=0.7.2

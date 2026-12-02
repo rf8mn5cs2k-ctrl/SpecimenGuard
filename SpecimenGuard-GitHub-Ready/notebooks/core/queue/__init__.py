@@ -1,0 +1,1 @@
+﻿# SpecimenGuard - Queue package
